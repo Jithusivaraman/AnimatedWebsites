@@ -1,0 +1,1 @@
+export default function BoutiquesPage() { return <div className="min-h-screen bg-black text-white flex items-center justify-center pt-20"><h1 className="text-4xl text-[#D4AF37] font-serif">Our Boutiques</h1></div>; }

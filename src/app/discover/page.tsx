@@ -1,0 +1,1 @@
+export default function DiscoverPage() { return <div className="min-h-screen bg-black text-white flex items-center justify-center pt-20"><h1 className="text-4xl text-[#D4AF37] font-serif">Discover Our Story</h1></div>; }
